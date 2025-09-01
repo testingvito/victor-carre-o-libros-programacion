@@ -1,0 +1,20 @@
+﻿<Window x:Class="Victor_carreno.modificarAutor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="modificarAutor" Height="300" Width="300" Closing="Window_Closing">
+    <Grid>
+        <Canvas Height="261" HorizontalAlignment="Left" Name="canvas1" VerticalAlignment="Top" Width="278">
+            <Label Canvas.Left="55" Canvas.Top="16" Content="Ingrese los datos del autor" Height="28" Name="lblTitulo" Width="195" />
+            <Label Canvas.Left="9" Canvas.Top="50" Content="ID:" Height="23" Name="lblId" Width="85" />
+            <Label Canvas.Left="9" Canvas.Top="115" Content="Nombre:" Height="23" Name="lblNombre" Width="85" />
+            <Label Canvas.Left="9" Canvas.Top="149" Content="Apellido:" Height="38" Name="lblApellido" Width="85" />
+            <TextBox Canvas.Left="100" Canvas.Top="50" Height="23" Name="txtId" Width="150" />
+            <TextBox Canvas.Left="100" Canvas.Top="115" Height="21" Name="txtNombre" Width="150" />
+            <TextBox Canvas.Left="100" Canvas.Top="149" Height="21" Name="txtApellido" Width="150" />
+            <Button Canvas.Left="100" Canvas.Top="233" Content="Modificar" Height="22" Name="btnModificar" Width="106" Click="btnModificar_Click" />
+            <Label Canvas.Left="9" Canvas.Top="183" Content="Nacionalidad:" Height="35" Name="lblNacionalidad" Width="85" />
+            <TextBox Canvas.Left="100" Canvas.Top="183" Height="21" Name="txtNacionalidad" Width="150" />
+            <Button Canvas.Left="100" Canvas.Top="79" Content="Buscar" Height="24" Name="btnBuscar" Width="106" Click="btnBuscar_Click" />
+        </Canvas>
+    </Grid>
+</Window>

@@ -1,0 +1,15 @@
+﻿<Window x:Class="Victor_carreno.MostrarAutores"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Victor_carreno"
+        mc:Ignorable="d"
+        Title="MostrarAutores" Height="347.699" Width="533.473" Loaded="Window_Loaded">
+    <Grid>
+        <Canvas HorizontalAlignment="Left" Height="308" VerticalAlignment="Top" Width="515">
+            <DataGrid x:Name="dataGrid" Canvas.Top="10" Height="298" Width="505"/>
+        </Canvas>
+
+    </Grid>
+</Window>

@@ -1,0 +1,17 @@
+﻿<Window x:Class="Victor_carreno.agregarLibro"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="agregarLibro" Height="300" Width="451" Closing="Window_Closing">
+    <Grid>
+        <Canvas Height="261" HorizontalAlignment="Left" Name="canvas1" VerticalAlignment="Top" Width="278">
+            <Label Canvas.Left="55" Canvas.Top="16" Content="Ingrese los datos del libro" Height="28" Name="lblTitulo" Width="195" />
+            <Label Canvas.Left="23" Canvas.Top="67" Content="ISBN:" Height="23" Name="lblIsbn" Width="85" />
+            <Label Canvas.Left="23" Canvas.Top="98" Content="Nombre:" Height="23" Name="lblNombre" Width="85" />
+            <Label Canvas.Left="23" Canvas.Top="135" Content="Autor:" Height="23" Name="lblAutor" Width="85" />
+            <TextBox Canvas.Left="100" Canvas.Top="67" Height="22" Name="txtIsbn" Width="150" />
+            <TextBox Canvas.Left="100" Canvas.Top="98" Height="23" Name="txtNombre" Width="150" />
+            <TextBox Canvas.Left="100" Canvas.Top="135" Height="23" Name="txtAutor" Width="150" />
+            <Button Canvas.Left="91" Canvas.Top="185" Content="Insertar" Height="35" Name="btnInsertar" Width="106" Click="btnInsertar_Click" />
+        </Canvas>
+    </Grid>
+</Window>
